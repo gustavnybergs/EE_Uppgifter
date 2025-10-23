@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Page</title>
+</head>
+<body>
+<h1>Secret Admin Page! 🔐</h1>
+
+<p>This page is protected by Spring Security.</p>
+<p>Only authenticated users can access this page!</p>
+
+<a th:href="@{/}">Back to Home</a>
+
+<br><br>
+
+<form th:action="@{/logout}" method="post">
+    <button type="submit">Logout</button>
+</form>
+</body>
+</html>
